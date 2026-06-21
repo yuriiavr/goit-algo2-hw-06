@@ -1,0 +1,9 @@
+lms-stage-access.log
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
